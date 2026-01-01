@@ -51,6 +51,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <script
+        src="https://analytics.ahrefs.com/analytics.js"
+        data-key="JjSpK/dLlSNVBCchDMNBxw"
+        async
+      ></script>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
