@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "lovable-introducing-connectors",
+    "title": "Introducing Connectors",
+    "creator": "Lovable",
+    "creatorUrl": "https://lovable.dev",
+    "category": "Product Demo",
+    "tags": ["lovable", "connectors", "product", "demo", "ux"],
+    "videoUrl": "/videos/lovable-introducing-connectors.mp4",
+    "thumbnailUrl": "/videos/thumbnails/lovable-introducing-connectors.jpg",
+    "description": "Introducing Connectors",
+    "originalUrl": "https://www.linkedin.com/posts/lovable-dev_introducing-lovable-connectors-build-more-activity-7407131976207392768-Is9K?utm_source=share&utm_medium=member_desktop&rcm=ACoAACO_IVoBjOKhBOlaEPkUbsQWbV57pPVAcfA"
+  },
+  {
+    "slug": "beehiiv-automations-v3",
+    "title": "Automations v3",
+    "creator": "Beehiiv",
+    "creatorUrl": "https://beehiiv.com",
+    "category": "Product Demo",
+    "tags": ["beehiiv", "automations", "product", "demo", "ux"],
+    "videoUrl": "/videos/beehiiv-automations-v3.mp4",
+    "thumbnailUrl": "/videos/thumbnails/beehiiv-automations-v3.jpg",
+    "description": "Introducing Automations v3",
+    "originalUrl": "https://www.linkedin.com/posts/tyler-denk_introducing-automations-v3-the-latest-and-activity-7407057275665666049-mWnX?utm_source=share&utm_medium=member_desktop&rcm=ACoAACO_IVoBjOKhBOlaEPkUbsQWbV57pPVAcfA"
+  },
+  {
+    "slug": "firecrawl-introducing-agent",
+    "title": "Introducing /agent",
+    "creator": "Firecrawl",
+    "creatorUrl": "https://firecrawl.com",
+    "category": "Product Demo",
+    "tags": ["firecrawl", "agent", "product", "demo", "ux"],
+    "videoUrl": "/videos/firecrawl-introducing-agent.mp4",
+    "thumbnailUrl": "/videos/thumbnails/firecrawl-introducing-agent.jpg",
+    "description": "Introducing /agent",
+    "originalUrl": "https://www.youtube.com/watch?v=5g3PKDoTnIo&t=1s"
+  },
+  {
+    "slug": "goodnotes-6",
+    "title": "Goodnotes 6",
+    "creator": "Goodnotes",
+    "creatorUrl": "https://goodnotes.com",
+    "category": "Product Demo",
+    "tags": ["goodnotes", "6", "product", "demo", "ux"],
+    "videoUrl": "/videos/goodnotes-6.webm",
+    "thumbnailUrl": "/videos/thumbnails/goodnotes-6.jpg",
+    "description": "Introducing Goodnotes 6",
+    "originalUrl": "https://www.youtube.com/watch?v=eLQOSY199gM"
+  },
+  {
+    "slug": "copilot-in-edge",
+    "title": "Copilot in Edge",
+    "creator": "Microsoft",
+    "creatorUrl": "https://microsoft.com",
+    "category": "Product Demo",
+    "tags": ["microsoft", "edge", "copilot", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/copilot-in-edge.webm",
+    "thumbnailUrl": "/videos/thumbnails/copilot-in-edge.jpg",
+    "description": "Introducing Copilot in Edge",
+    "originalUrl": "https://www.youtube.com/watch?v=CLH8gU--YBU"
+  },
+  {
+    "slug": "openai-brand",
+    "title": "OpenAI Brand",
+    "creator": "OpenAI",
+    "creatorUrl": "https://openai.com",
+    "category": "Brand",
+    "tags": ["openai", "brand", "product", "demo", "ux"],
+    "videoUrl": "/videos/openai-brand.webm",
+    "thumbnailUrl": "/videos/thumbnails/openai-brand.jpg",
+    "description": "Introducing OpenAI Brand",
+    "originalUrl": "https://www.youtube.com/watch?v=k3d_xeVxEOE"
+  },
+  {
+    "slug": "chatgpt-atlas",
+    "title": "ChatGPT Atlas",
+    "creator": "OpenAI",
+    "creatorUrl": "https://openai.com",
+    "category": "Product Demo",
+    "tags": ["openai", "atlas", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/chatgpt-atlas.webm",
+    "thumbnailUrl": "/videos/thumbnails/chatgpt-atlas.jpg",
+    "description": "Introducing ChatGPT Atlas",
+    "originalUrl": "https://www.youtube.com/watch?v=Ej6hnsQgV_c"
+  }
+]
