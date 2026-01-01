@@ -190,5 +190,29 @@
     "thumbnailUrl": "/videos/thumbnails/rebranding-resend.jpg",
     "description": "Rebranding Resend",
     "originalUrl": "https://www.youtube.com/watch?v=6qo2jL2YNTE"
+  },
+  {
+    "slug": "contra",
+    "title": "Introducing the New Contra",
+    "creator": "Contra",
+    "creatorUrl": "https://contra.com",
+    "category": "Brand",
+    "tags": ["contra", "new", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/contra.mp4",
+    "thumbnailUrl": "/videos/thumbnails/contra.jpg",
+    "description": "Introducing the New Contra",
+    "originalUrl": "https://x.com/contra/status/1976332479348068705"
+  },
+  {
+    "slug": "base44",
+    "title": "Build it your way",
+    "creator": "Base44",
+    "creatorUrl": "https://base44.com",
+    "category": "Brand",
+    "tags": ["base44", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/base44.mp4",
+    "thumbnailUrl": "/videos/thumbnails/base44.jpg",
+    "description": "Build it your way",
+    "originalUrl": "https://www.linkedin.com/posts/ori-cohen-362597182_a-new-spot-for-base44-you-have-the-idea-activity-7412509160703037442-DFzg?utm_source=share&utm_medium=member_desktop&rcm=ACoAACO_IVoBjOKhBOlaEPkUbsQWbV57pPVAcfA"
   }
 ]
