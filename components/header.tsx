@@ -33,10 +33,6 @@ export function Header({ onSearchClick }: HeaderProps) {
               <span className="sr-only">Search</span>
             </Button>
             <ThemeToggle />
-            <Button variant="ghost" size="icon" className="h-9 w-9">
-              <Menu className="h-4 w-4" />
-              <span className="sr-only">Menu</span>
-            </Button>
           </div>
         </div>
       </div>

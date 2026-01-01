@@ -14,8 +14,34 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Motiongeist - Curated SaaS Videos",
-  description: "A curated directory of SaaS videos",
+  title: "Motiongeist - Curated product and brand videos",
+  description: "A curated directory of product and brand videos",
+  openGraph: {
+    title: "Motiongeist - Curated product and brand videos",
+    description: "A curated directory of product and brand videos",
+    url: "https://motiongeist.com",
+    siteName: "Motiongeist",
+    images: [
+      {
+        url: "/motiongeist-og.png",
+        width: 1200,
+        height: 630,
+        alt: "Motiongeist - Curated product and brand videos",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Motiongeist - Curated product and brand videos",
+    description: "A curated directory of product and brand videos",
+    images: ["/motiongeist-og.png"],
+  },
+  metadataBase: new URL("https://motiongeist.com"),
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({
