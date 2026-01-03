@@ -214,5 +214,17 @@
     "thumbnailUrl": "/videos/thumbnails/base44.jpg",
     "description": "Build it your way",
     "originalUrl": "https://www.linkedin.com/posts/ori-cohen-362597182_a-new-spot-for-base44-you-have-the-idea-activity-7412509160703037442-DFzg?utm_source=share&utm_medium=member_desktop&rcm=ACoAACO_IVoBjOKhBOlaEPkUbsQWbV57pPVAcfA"
+  },
+  {
+    "slug": "manus-1.5",
+    "title": "Manus 1.5",
+    "creator": "Manus",
+    "creatorUrl": "https://manus.im/",
+    "category": "Product",
+    "tags": ["manus", "1.5", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/manus-1.5.mp4",
+    "thumbnailUrl": "/videos/thumbnails/manus-1.5.jpg",
+    "description": "Introducing Manus 1.5",
+    "originalUrl": "https://x.com/ManusAI/status/1978854323774792135"
   }
 ]
