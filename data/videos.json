@@ -226,5 +226,17 @@
     "thumbnailUrl": "/videos/thumbnails/manus-1.5.jpg",
     "description": "Introducing Manus 1.5",
     "originalUrl": "https://x.com/ManusAI/status/1978854323774792135"
+  },
+  {
+    "slug": "gmail-gemini-era",
+    "title": "Gmail Gemini Era",
+    "creator": "Google",
+    "creatorUrl": "https://google.com",
+    "category": "Product",
+    "tags": ["google", "ai", "gemini", "product", "demo", "ux", "ai"],
+    "videoUrl": "/videos/gmail-gemini.mp4",
+    "thumbnailUrl": "/videos/thumbnails/gmail-gemini-era.jpg",
+    "description": "Introducing Gmail Gemini Era",
+    "originalUrl": "https://x.com/OfficialLoganK/status/2009301505329762708"
   }
 ]
