@@ -49,6 +49,13 @@ export function getVideoBySlug(slug: string): Video | undefined {
   return video ? enrichVideo(video) : undefined;
 }
 
+export function getVideosBySlugs(slugs: string[]): Video[] {
+  const videos = getAllVideos();
+  return slugs
+    .map((slug) => videos.find((video) => video.slug === slug))
+    .filter((video): video is Video => Boolean(video));
+}
+
 export function getVideosByCategory(category: string): Video[] {
   if (category === "All") {
     return getAllVideos();
