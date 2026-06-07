@@ -10,14 +10,14 @@ interface ShareButtonProps {
 
 export function ShareButton({ title, slug }: ShareButtonProps) {
   const handleShare = async () => {
-    const url = window.location.href;
+    const url = `${window.location.origin}/video/${slug}`;
     if (navigator.share) {
       try {
         await navigator.share({
           title: title,
           url: url,
         });
-      } catch (err) {
+      } catch {
         // User cancelled or error occurred
       }
     } else {
@@ -34,6 +34,5 @@ export function ShareButton({ title, slug }: ShareButtonProps) {
     </Button>
   );
 }
-
 
 
