@@ -28,6 +28,7 @@ export function VideoPlayer({
       <video
         ref={videoRef}
         src={videoUrl}
+        aria-label={title}
         className="h-full w-full object-cover"
         controls
         autoPlay
@@ -37,4 +38,3 @@ export function VideoPlayer({
     </div>
   );
 }
-

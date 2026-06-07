@@ -1,27 +1,15 @@
 "use client";
 
 import { Suspense } from "react";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { getAllCategories } from "@/lib/videos";
-import { useSearchParams, useRouter, usePathname } from "next/navigation";
+import { getAllCategories, slugify } from "@/lib/videos";
+import { useSearchParams } from "next/navigation";
 
 function TagFilterContent() {
-  const router = useRouter();
-  const pathname = usePathname();
   const searchParams = useSearchParams();
   const categories = getAllCategories();
   const selectedCategory = searchParams.get("category") || "All";
-
-  const handleCategoryChange = (category: string) => {
-    const params = new URLSearchParams(searchParams.toString());
-    if (category === "All") {
-      params.delete("category");
-    } else {
-      params.set("category", category);
-    }
-    const queryString = params.toString();
-    router.push(`${pathname}${queryString ? `?${queryString}` : ""}`);
-  };
 
   return (
     <div className="sticky top-12 z-40 w-full bg-background">
@@ -32,14 +20,20 @@ function TagFilterContent() {
               key={category}
               variant={selectedCategory === category ? "default" : "ghost"}
               size="sm"
-              onClick={() => handleCategoryChange(category)}
               className={`cursor-pointer whitespace-nowrap rounded-full transition-all ${
                 selectedCategory === category
                   ? "bg-foreground text-background hover:bg-foreground/90"
                   : "hover:bg-muted"
               }`}
+              asChild
             >
-              {category}
+              <Link
+                href={
+                  category === "All" ? "/" : `/category/${slugify(category)}`
+                }
+              >
+                {category}
+              </Link>
             </Button>
           ))}
         </div>
