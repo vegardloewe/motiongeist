@@ -7,6 +7,8 @@ import {
   getAllVideos,
 } from "@/lib/videos";
 import { SITE_URL } from "@/lib/seo";
+import { getAllSearchIntentSlugs } from "@/lib/search-intent-pages";
+import { getAllEditorialSlugs } from "@/lib/editorial-pages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -47,8 +49,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
+  const inspirationRoutes = getAllSearchIntentSlugs().map((slug) => ({
+    url: `${SITE_URL}/inspiration/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.75,
+  }));
+
+  const editorialRoutes = getAllEditorialSlugs().map((slug) => ({
+    url: `${SITE_URL}/editorial/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.75,
+  }));
+
   return [
     ...staticRoutes,
+    ...inspirationRoutes,
+    ...editorialRoutes,
     ...categoryRoutes,
     ...videoRoutes,
     ...companyRoutes,
